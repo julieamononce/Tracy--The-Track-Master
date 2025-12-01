@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang= "en">
+<head>
+    <meta charset="UTF-8" />
+    <title>TRACY- The Track Master</title>
+    <script defer src="script.js"></script>
+    <style>
+        body {font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif; margin:40px; }
+        input, button { margin:4px; padding:6px 10px; }
+        input, button { margin: 4px; }
+        table {border-collapse: collapse; margin-top: 20px; width: 80%;}
+        th, td { border: 1px solid #ddd; padding: 8px 12px; text-align: left; }
+        th { background-color: aliceblue;}
+        button { cursor: pointer;}
+    </style>
+</head>
+<body>
+    <h1>TRACY- The Task Master (MongoDB CRUD)</h1>
+    <h3>HELLO WORLD! I am here to help with tracking your tasks!</h3>
+
+    <div>
+        <input id="title" placeholder="Task Title">
+        <input id="category" placeholder="Category">
+        <button id="addBtn">Add Task</button>
+    </div>
+
+    <table id="taskTable">
+        <thead>
+            <tr>
+            <th>Title</th>
+            <th>Category</th>
+            <th>Completed</th>
+            <th>Actions</th>
+            </tr>
+        </thead>
+        <tbody></tbody>
+
+    </table>
+</body>
+</html>

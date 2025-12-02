@@ -1,50 +1,66 @@
-# Welcome to your Expo app 👋
+# Introducing Tracy 👋
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
 
-## Get started
+Tracy-- The Task Master is a simple full-stack CRUD application built to demonstrate how MongoDB, Mongoose, Express, and Node.js work together to store, retrieve, update, and delete data in JSON format.
+The project provides a clean and minimal UI where users can manage tasks using a table-based interface.
 
-1. Install dependencies
+## Tools & Frameworks Used
+### Backend
+- Node.js: Using JavaScript for the server
+- Express.js: Web server framwork
+- MongoDB: NoSQL document database
+- Mongoose: Object Data Modeling library to communicate with MongoDB
+
+### Frontend
+- HTML + CSS: Simple interface with form and table
+
+
+## Project Set Up 
+
+1. Clone the Repository
+
+   ```bash
+   git clone https://github.com/julieamononce/Tracy--The-Track-Master.git
+   cd Tracy--The-Tracy-Master
+   ```
+
+2. Install Dependencies
 
    ```bash
    npm install
    ```
 
-2. Start the app
+3. Start MongoDB
+   Start it MongoDB using this in the terminal
 
    ```bash
-   npx expo start
+   brew services start mongodb-community
    ```
 
-In the output, you'll find options to open the app in a
+4. Run the Server
+   Start the backend
+   ```bash
+   node app.js
+   ```
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+5. Open the App
+   Use the link the terminal gives you. Press Control simultaniously as you click on the link
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+## How to Use the APP
+   The app supports all four CRUD operations.
+   It can CREATE, READ, UPDATE, and DELETE
 
-## Get a fresh project
+   1. CREATE- Adding a Task
+   Once the localhost is running, you will be able to add a Task Title, additinally you'll be able to add a optional category, then press the Add Task Button
 
-When you're ready, run:
+   2. READ - Viewing All Tasks
+   Once a task title has been added, the table will automaticall load all tasks
 
-```bash
-npm run reset-project
-```
+   3. UPDATE- Completed Status
+   Once you've completed a task you can press the toggle to switch between complete and incomplete.
+   In addition to flipping between complete/incomplete, you can edit your input fields by pressing the Edit Button.
+   After making an Edit, you can save it or cancel your change.
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+   4. DELETE= Remove a Task
+   After having some tasks, you can delete them by clicking the delete button which will remove the document from the UI and from the MongoDB.
 
-## Learn more
-
-To learn more about developing your project with Expo, look at the following resources:
-
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
-
-## Join the community
-
-Join our community of developers creating universal apps.
-
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.

@@ -4,6 +4,10 @@
 Tracy-- The Task Master is a simple full-stack CRUD application built to demonstrate how MongoDB, Mongoose, Express, and Node.js work together to store, retrieve, update, and delete data in JSON format.
 The project provides a clean and minimal UI where users can manage tasks using a table-based interface.
 
+## Team Info
+Team Name: The Task Masters
+Team Members: Julie Amon and Noah Gillespie
+
 ## Tools & Frameworks Used
 ### Backend
 - Node.js: Using JavaScript for the server
@@ -15,7 +19,7 @@ The project provides a clean and minimal UI where users can manage tasks using a
 - HTML + CSS: Simple interface with form and table
 
 
-## Project Set Up 
+## Project Set Up (User Guide)
 
 1. Clone the Repository
 
